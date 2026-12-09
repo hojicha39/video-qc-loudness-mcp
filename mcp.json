@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "video-qc-loudness": {
+      "url": "https://mcp.apify.com/?tools=alpery/video-qc-loudness-mcp"
+    }
+  }
+}
