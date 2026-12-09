@@ -2,6 +2,7 @@
 
 [![Apify Store](https://img.shields.io/badge/Apify%20Store-Listed-00C853?logo=apify)](https://apify.com/alpery/video-qc-loudness-mcp)
 [![MCP Remote](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue)](https://mcp.apify.com/?tools=alpery/video-qc-loudness-mcp)
+[![Video QC, EBU R128 Loudness & Contact Sheet MCP connector](https://glama.ai/mcp/connectors/com.apify.mcp/video-qc-ebu-r128-loudness-and-contact-sheet/badges/score.svg)](https://glama.ai/mcp/connectors/com.apify.mcp/video-qc-ebu-r128-loudness-and-contact-sheet)
 [![License: MIT](https://img.shields.io/badge/Docs%20License-MIT-yellow.svg)](LICENSE)
 
 Deterministic **FFprobe / FFmpeg Video & Audio Delivery QC, EBU R128 Loudness (LUFS / True Peak), Anomaly Detection, and Visual Contact-Sheet Generator** exposed as a hosted remote **Model Context Protocol (MCP)** server and REST API on Apify.
